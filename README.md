@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Component Lab
 
-## Getting Started
+一个用于组件演示、样式联调和测试验证的 Next.js 起步项目，适合直接部署到 Vercel。
 
-First, run the development server:
+## 技术栈
+
+- Next.js 16 App Router
+- TypeScript
+- Tailwind CSS 4
+- ESLint
+
+## 本地启动
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+打开 [http://localhost:3000](http://localhost:3000) 查看页面。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 当前结构
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/page.tsx`
+  组件演示首页，包含展示区、预览区和 QA 清单。
+- `src/components`
+  推荐后续把真实业务组件放在这里。
+- `public`
+  放静态资源，如图标、示例图、品牌素材。
 
-## Learn More
+## 推荐扩展
 
-To learn more about Next.js, take a look at the following resources:
+- 新增 `src/components` 目录并按组件拆分文件。
+- 为每个组件创建单独演示区或动态路由。
+- 接入 Storybook、Playwright 或视觉回归测试。
+- 推送到 Git 仓库后接入 Vercel 自动部署。
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 部署到 Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. 把项目推到 GitHub、GitLab 或 Bitbucket。
+2. 在 Vercel 中导入仓库。
+3. Framework Preset 选择 Next.js。
+4. 保持默认构建命令即可完成部署。

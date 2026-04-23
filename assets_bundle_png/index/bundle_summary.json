@@ -1,0 +1,16 @@
+{
+  "total_files_in_uploaded_zips": 336,
+  "unique_files_kept": 228,
+  "duplicates_removed": 108,
+  "dedupe_rule": "remove only when original filename, dimensions, and RGBA content hash are all identical",
+  "categories": {
+    "bars": 8,
+    "buttons": 54,
+    "effects": 2,
+    "icons": 112,
+    "labels": 6,
+    "side_arrows": 16,
+    "tabs": 12,
+    "top_nav": 18
+  }
+}
